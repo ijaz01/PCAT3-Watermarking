@@ -1,0 +1,9 @@
+results/
+figures/
+octave-workspace
+*.asv
+# USC-SIPI images are downloaded separately (see README.md)
+images/peppers.png
+images/baboon.png
+images/airplane.png
+images/sailboat.png
