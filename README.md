@@ -112,4 +112,4 @@ after publication.
 
 ## License
 
-[To be chosen by the authors before the repository is made public.]
+This project is licensed under the MIT License - see the LICENSE file for details.
